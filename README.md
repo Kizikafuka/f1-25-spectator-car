@@ -1,0 +1,3 @@
+# Spectator Car (any season)
+
+Needs Spectator/Broadcast Mode. Grand Prix and season modes only, not tested in Career. Adds one pickable spectator car (the F1 World driver Arron Barnes, number 99) to the F1 2026 grid and to every Classic Seasons year, as a third car of the season's last team. The team's second driver becomes the third car and still races. Use Spectator/Broadcast Mode's garage start to park the car and watch. One selector layer over all content packages, so seasons that other addons add are covered too. Options: on/off, which seasons (all / 2026 only / classic only), and the 23-car track world. Replaces the spectator part of PPS 2016 (it skips a season that already has the driver). MIT licence.

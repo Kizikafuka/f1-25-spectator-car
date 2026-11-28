@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "ops": [
+    {
+      "op": "set",
+      "select": "{446668bc25ba571c}[_metadata_=f1_26]",
+      "field": "worldEri",
+      "value_from": "{446668bc25ba571c}[_metadata_=myteam_26].worldEri"
+    },
+    {
+      "op": "set",
+      "select": "{446668bc25ba571c}[_metadata_=f1_26]",
+      "field": "worldAssetGroup",
+      "value_from": "{446668bc25ba571c}[_metadata_=myteam_26].worldAssetGroup"
+    },
+    {
+      "op": "set",
+      "select": "entrants.entrant_setup_modes.entrant_setup_mode[_metadata_=swofty_f1]",
+      "field": "max_entrants",
+      "value": "23"
+    }
+  ]
+}

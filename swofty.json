@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "kizi.spectator-car",
+  "name": "Spectator Car (any season)",
+  "version": "0.2.2",
+  "author": "Kizi",
+  "description": "Needs Spectator/Broadcast Mode. Adds a pickable spectator car (#99) to the F1 2026 grid (Cadillac) and Classic Seasons. Grand Prix only, not tested in Career.",
+  "license": "MIT",
+  "icon": "icon.png",
+  "category": "utility",
+  "kind": [
+    "native",
+    "database"
+  ],
+  "compat": {
+    "game": "f1_25",
+    "launcher": ">=1.7.0",
+    "game_builds": [
+      ">=25251167"
+    ]
+  },
+  "requires": [
+    {
+      "id": "swofty.core",
+      "version": ">=0.2.13"
+    },
+    {
+      "id": "kizi.spectator-hud",
+      "version": ">=0.0.40"
+    }
+  ],
+  "load_after": [
+    "kizi.pps-2016",
+    "kizi.spectator-hud",
+    "kizi.grid-2017"
+  ],
+  "options": [
+    {
+      "id": "spectator_2026",
+      "type": "toggle",
+      "label": "Spectator car in F1 2026",
+      "description": "Number 99 (Arron Barnes) takes the second Cadillac seat so you can pick it; the real second driver becomes the third car and still races. Grid 23 cars. Change needs a rebuild/restart.",
+      "default": true,
+      "binds": "db"
+    },
+    {
+      "id": "classic",
+      "type": "toggle",
+      "label": "Spectator car in Classic Seasons",
+      "description": "Same for every Classic Seasons year: a third car of the last team, number 99 (the next free one if a driver has it, like Giovinazzi). Off = normal classic grids.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "back",
+      "type": "toggle",
+      "label": "Spectator car starts at the back of the grid",
+      "description": "When you drive the spectator car (#99): placed one row behind the last car of the grid at the race start, with or without qualifying. Held while the car stands still; it lets go the moment you drive.",
+      "default": true,
+      "binds": "native"
+    }
+  ],
+  "operations": {
+    "database": [
+      "db/entry26.json",
+      "db/world.json"
+    ],
+    "native": [
+      {
+        "dll": "native/kizi_spectator_car.dll"
+      }
+    ]
+  }
+}

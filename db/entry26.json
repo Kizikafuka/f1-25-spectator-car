@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "ops": [
+    {
+      "op": "add-row",
+      "when": { "spectator_2026": true },
+      "table": "entrants.entrant_lists.entrant_list_34",
+      "from": "entrants.entrant_lists.entrant_list_34.entrant[_metadata_=gm_cadillac_02]",
+      "set": { "_metadata_": "gm_cadillac_03" }
+    },
+    {
+      "op": "set",
+      "when": { "spectator_2026": true },
+      "select": "entrants.entrant_lists.entrant_list_34.entrant[_metadata_=gm_cadillac_02]",
+      "field": "entrant_reference",
+      "value": "arron_barnes"
+    },
+    {
+      "op": "set",
+      "when": { "spectator_2026": true },
+      "select": "entrants.entrant_lists.entrant_list_34.entrant[_metadata_=gm_cadillac_02]",
+      "field": "car_number",
+      "value": "99"
+    },
+    {
+      "op": "set",
+      "when": { "spectator_2026": true },
+      "select": "entrants.entrant_setup_modes.entrant_setup_mode[_metadata_=f1_26]",
+      "field": "max_entrants",
+      "value": "23"
+    },
+    {
+      "op": "set",
+      "when": { "spectator_2026": true },
+      "select": "entrants.entrant_setup_modes.entrant_setup_mode[_metadata_=f1_generic_2026]",
+      "field": "max_entrants",
+      "value": "23"
+    },
+    {
+      "op": "set",
+      "when": { "spectator_2026": true },
+      "select": "entrants.entrant_setup_modes.entrant_setup_mode[_metadata_=f1_custom_team_2026]",
+      "field": "max_entrants",
+      "value": "25"
+    }
+  ]
+}
